@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 606,
       "digest": "sha256:55aff153dc88080f2aabbaa4a6be17288a9730bf7d6e98c53c344c4205d9a16d",
-      "download_count": 37,
+      "download_count": 42,
       "created_at": "2026-11-18T03:02:56Z",
       "updated_at": "2026-11-18T03:02:57Z",
       "browser_download_url": "https://github.com/init-co-jp/diff-tour/releases/download/v0.7.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5457680,
       "digest": "sha256:a14c59132fe5f9cc80069c9a7072c4f49c9a2946a379fbc745aa1b642e15d4f8",
-      "download_count": 35,
+      "download_count": 40,
       "created_at": "2026-11-18T03:02:55Z",
       "updated_at": "2026-11-18T03:02:55Z",
       "browser_download_url": "https://github.com/init-co-jp/diff-tour/releases/download/v0.7.0/diff-tour_0.7.0_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5705745,
       "digest": "sha256:16ca1adf7ce418ef5a39f5d6ce0ed7ba55297e0af90214bb52ef167de5c2a3d7",
-      "download_count": 118,
+      "download_count": 133,
       "created_at": "2026-11-18T03:02:55Z",
       "updated_at": "2026-11-18T03:02:56Z",
       "browser_download_url": "https://github.com/init-co-jp/diff-tour/releases/download/v0.7.0/diff-tour_0.7.0_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5332151,
       "digest": "sha256:1a2f0d273e5d8ed4a911b2d54ecc6fbc08a2328acbf905ff9c7c91a82a219f63",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-11-18T03:02:55Z",
       "updated_at": "2026-11-18T03:02:56Z",
       "browser_download_url": "https://github.com/init-co-jp/diff-tour/releases/download/v0.7.0/diff-tour_0.7.0_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5735068,
       "digest": "sha256:6fc2ed043eaf691d9684b6a78b2072adb9d8c7c0d1f4ba8eee063d63b5eb97f2",
-      "download_count": 27,
+      "download_count": 31,
       "created_at": "2026-11-18T03:02:55Z",
       "updated_at": "2026-11-18T03:02:55Z",
       "browser_download_url": "https://github.com/init-co-jp/diff-tour/releases/download/v0.7.0/diff-tour_0.7.0_windows_amd64.zip"
