@@ -37,22 +37,22 @@ Total: **49,116** lines of code across **124** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 387 · **Forks**: 26 · **Open issues**: 8 · **Contributors**: 7
+- **Stars**: 389 · **Forks**: 27 · **Open issues**: 9 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 51
+- **Releases**: 8 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 51
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 5 | 0 | 0 | 7 | 0 | 10 |
-| 90d | 2026-09-14 | 8 | 0 | 0 | 8 | 0 | 50 |
-| last180d | 2026-06-16 | 8 | 0 | 0 | 8 | 0 | 50 |
-| 360d | 2025-12-18 | 8 | 0 | 0 | 8 | 0 | 50 |
-| last720d | 2024-12-23 | 8 | 0 | 0 | 8 | 0 | 51 |
+| 30d | 2026-11-14 | 1 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-15 | 5 | 0 | 0 | 7 | 1 | 10 |
+| 90d | 2026-09-15 | 8 | 0 | 0 | 8 | 1 | 50 |
+| last180d | 2026-06-17 | 8 | 0 | 0 | 8 | 1 | 50 |
+| 360d | 2025-12-19 | 8 | 0 | 0 | 8 | 1 | 50 |
+| last720d | 2024-12-24 | 8 | 0 | 0 | 8 | 1 | 51 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for diff-tour lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:58:58Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:56:19Z._
